@@ -1,59 +1,65 @@
 # HbysFrontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.6.
+Bu proje, [Angular CLI](https://github.com/angular/angular-cli) kullanılarak **20.3.6** sürümü ile oluşturulmuştur.
 
-## Development server
+## 🚀 Geliştirme Sunucusu (Development Server)
 
-To start a local development server, run:
+Projeyi yerel ortamda çalıştırmak için aşağıdaki komutu kullanın:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Sunucu çalıştıktan sonra tarayıcınızdan şu adrese gidin:
+http://localhost:4200/
 
-## Code scaffolding
+Kaynak dosyalarda yaptığınız değişiklikler otomatik olarak uygulamaya yansıyacaktır.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🧩 Kod Oluşturma (Code Scaffolding)
+
+Angular CLI, hızlı bir şekilde bileşen oluşturmanıza olanak sağlar.
+
+Yeni bir component oluşturmak için:
 
 ```bash
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Tüm kullanılabilir komutları görmek için:
 
 ```bash
 ng generate --help
 ```
 
-## Building
+## 🏗️ Build (Derleme)
 
-To build the project run:
+Projeyi derlemek için:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Derleme sonucunda oluşan dosyalar `dist/` klasörü altında oluşturulur.
+Production build varsayılan olarak performans optimizasyonları içerir.
 
-## Running unit tests
+## 🧪 Unit Testleri Çalıştırma
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Karma test aracı ile unit testleri çalıştırmak için:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## 🔍 End-to-End (E2E) Testler
 
-For end-to-end (e2e) testing, run:
+E2E testlerini çalıştırmak için:
 
 ```bash
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 📌 Not
 
-## Additional Resources
+Bu proje, HBYS (Hastane Bilgi Yönetim Sistemi) frontend uygulaması olarak geliştirilmiştir ve Angular ile oluşturulmuştur.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
